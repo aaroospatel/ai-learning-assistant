@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Project Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Learning Assistant</h1>
+            <p class="subtitle">Your smart study companion</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="userInput">Enter your text or code:</label>
+                <textarea 
+                    id="userInput" 
+                    placeholder="Paste your text, code, or any content you'd like to work with..."
+                    rows="8"
+                ></textarea>
+
+                <div class="controls">
+                    <div class="dropdown-wrapper">
+                        <label for="actionSelect">Choose action:</label>
+                        <select id="actionSelect">
+                            <option value="summarize">Summarize</option>
+                            <option value="explain">Explain Code</option>
+                            <option value="quiz">Generate Quiz</option>
+                        </select>
+                    </div>
+
+                    <button id="submitBtn" type="button">Process</button>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <h2>Output</h2>
+                <div id="output" class="output-content">
+                    <p class="placeholder">Your results will appear here...</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Student Project Dashboard &copy; 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
